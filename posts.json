@@ -903,6 +903,37 @@
           "url": "https://www.pymnts.com/news/b2b-payments/2026/ai-agents-put-corporate-card-spending-rules-to-the-test/"
         }
       ]
+    },
+    {
+      "slug": "2026-11-22-ai-agents-moving-money-need-a-liability-answer",
+      "date": "2026-11-22",
+      "title": "AI agents can move money. Nobody has settled who pays when they get it wrong.",
+      "summary": "A Treasury nominee would not say who is liable for unauthorized AI agent transfers, while at least five large banks block outside agents. Settle liability before go-live.",
+      "body": [
+        "At a Senate Banking Committee nomination hearing, FedScoop reports, Treasury nominee Rebekah Jurata declined to say who is liable when a third-party AI agent makes an unauthorized transfer from a consumer's bank account, pointing to \"a lot of unanswered questions.\" Banks are not waiting for an answer. American Banker reports that at least five large banks, including JPMorganChase, Citi, Bank of America, Wells Fargo and Morgan Stanley, are blocking external AI agents from customer accounts, after one fraud team saw an agent reset a password and move $100,000.",
+        "Why it matters: many of these agents log in with the customer's own password. The Cloud Security Alliance cites its survey finding that 68% of respondents could not clearly distinguish AI agent activity from human activity, and an American Bankers Association survey in which 77% of adults were concerned about giving agents permission to move money. When no one can tell who acted, no one can say who pays.",
+        "From a delivery seat, unsettled liability is a delivery risk, not only a legal one. If an agent you ship touches payments, accounts or approvals, your contract and runbook must answer what regulators have not: who absorbs the loss, and how you prove what the agent did versus the person.",
+        "Takeaway: before an agent moves money, give it its own scoped, revocable credentials instead of a shared login, and write the liability split into the agreement with every party it acts for."
+      ],
+      "tags": [
+        "Governance",
+        "Security",
+        "Adoption"
+      ],
+      "sources": [
+        {
+          "title": "FedScoop: Treasury nominee noncommittal on responsibility for rogue AI agents in accounts (November 2026)",
+          "url": "https://fedscoop.com/treasury-nominee-ai-agents-bank-accounts/"
+        },
+        {
+          "title": "American Banker: Banks are blocking external AI agents. Is this sustainable? (October 2026)",
+          "url": "https://www.americanbanker.com/news/banks-are-blocking-external-ai-agents-is-this-sustainable"
+        },
+        {
+          "title": "Cloud Security Alliance: Banks Block Personal AI Agents: Liability, Credentials, and Fragmentation (November 2026)",
+          "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-banks-block-personal-ai-agents-20261102-cs/"
+        }
+      ]
     }
   ]
 }
