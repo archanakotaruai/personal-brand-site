@@ -934,6 +934,37 @@
           "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-banks-block-personal-ai-agents-20261102-cs/"
         }
       ]
+    },
+    {
+      "slug": "2026-11-23-ai-agents-paid-per-outcome-define-resolved",
+      "date": "2026-11-23",
+      "title": "AI agents are now paid per outcome. Define \"resolved\" before you sign.",
+      "summary": "Sierra doubled its valuation to $30B on outcome-based pricing for customer service agents. If you pay per resolution, the contract has to say what counts as one.",
+      "body": [
+        "TechCrunch reports that Sierra, which builds customer service AI agents, raised $1.75 billion at a $30 billion valuation, double its value from about six months ago. The company says almost half of the Fortune 50 are customers, and that outcome-based pricing helped it double run-rate revenue to $400 million within five months. CMSWire, noting that the figures are self-reported, describes the model as charging for results such as a resolved problem, an originated loan or a retained subscriber, rather than usage or tokens.",
+        "Why it matters: paying per outcome shifts the fight from token bills to definitions. Customers are watching what counts as success. In a Gartner survey of 3,566 customers, 87% said companies using GenAI for service must offer a way to reach a human agent.",
+        "From a delivery seat, outcome pricing is good news only if the outcome is defined in writing and measured by both sides. A ticket closed because a frustrated customer gave up is not a resolution, but a loose definition will bill it as one. A clear human escalation path also protects the metric you are paying for.",
+        "Takeaway: before you sign an outcome-priced agent contract, write down what counts as resolved, who measures it, how reopened cases and human handoffs are treated, and run a baseline period to check the vendor's numbers against your own."
+      ],
+      "tags": [
+        "Adoption",
+        "ROI",
+        "Customer Service"
+      ],
+      "sources": [
+        {
+          "title": "TechCrunch: Sierra doubles valuation to $30B within six months as demand for AI in CX takes off (November 2026)",
+          "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/"
+        },
+        {
+          "title": "CMSWire: Sierra Hits $30B Valuation on $1.75B Series F (November 2026)",
+          "url": "https://www.cmswire.com/contact-center/sierra-hits-30b-valuation-on-175b-series-f/"
+        },
+        {
+          "title": "Gartner: Survey Finds 87% of Customers Say Companies Using GenAI for Customer Service Must Provide Access to a Human Agent (August 2026)",
+          "url": "https://www.gartner.com/en/newsroom/press-releases/2026-08-04-gartner-survey-finds-87-percent-of-customers-say-companies-using-genai-for-customer-service-must-provide-access-to-a-human-agent0"
+        }
+      ]
     }
   ]
 }
