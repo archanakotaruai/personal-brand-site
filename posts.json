@@ -965,6 +965,37 @@
           "url": "https://www.gartner.com/en/newsroom/press-releases/2026-08-04-gartner-survey-finds-87-percent-of-customers-say-companies-using-genai-for-customer-service-must-provide-access-to-a-human-agent0"
         }
       ]
+    },
+    {
+      "slug": "2026-11-24-ai-agents-many-platforms-borrowed-access",
+      "date": "2026-11-24",
+      "title": "AI agents now run on many platforms. Most borrow someone's access.",
+      "summary": "Nudge Security telemetry shows half of organizations with AI agents run seven or more, often across platforms and on the creator's credentials. Ownership has to follow.",
+      "body": [
+        "Nudge Security's second AI Adoption in Practice report, based on telemetry from customer environments rather than surveys, finds that more than half of organizations using AI agents run them on multiple platforms. Among those organizations, half run seven or more agents and more than four in 10 run more than 10. Help Net Security notes the agents were spread across 15 platforms, from project management and CRM tools to automation services, and that many act through the OAuth grant or API key of the employee who set them up. Half of organizations had 27 or more AI tools as of October 2026.",
+        "Why it matters: an agent built inside a work tool does not get its own identity by default. It inherits a person's access, so it can reach email, documents and code with permissions nobody granted to it directly. When that employee changes roles or leaves, the agent may keep running, or fail without warning.",
+        "From a delivery seat, this is a lifecycle problem more than a tooling one. Each platform has its own console, so no single team sees the full set of agents or whose credentials they use.",
+        "Takeaway: list every agent across platforms with its owner and the account it runs under, move high-access agents to service accounts, and add agent review to your offboarding checklist."
+      ],
+      "tags": [
+        "Governance",
+        "Security",
+        "Adoption"
+      ],
+      "sources": [
+        {
+          "title": "Nudge Security: More Than Half of Organizations Using AI Agents Run Them Across Multiple Platforms (November 2026)",
+          "url": "https://www.nudgesecurity.com/press/ai-adoption-in-practice-nov-2026"
+        },
+        {
+          "title": "Help Net Security: AI agents inherit employee access, and nobody's watching how they use it (November 2026)",
+          "url": "https://www.helpnetsecurity.com/2026/11/19/ai-agents-employee-credentials-nudge-security-report/"
+        },
+        {
+          "title": "IT Brief: More than half of firms run AI agents across platforms (November 2026)",
+          "url": "https://itbrief.news/story/more-than-half-of-firms-run-ai-agents-across-platforms"
+        }
+      ]
     }
   ]
 }
