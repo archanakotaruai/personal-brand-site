@@ -996,6 +996,33 @@
           "url": "https://itbrief.news/story/more-than-half-of-firms-run-ai-agents-across-platforms"
         }
       ]
+    },
+    {
+      "slug": "2026-11-26-soc-ai-agents-autonomy-earned",
+      "date": "2026-11-26",
+      "title": "Most SOCs now run AI agents. Autonomy is still earned, not granted.",
+      "summary": "A Strike48 survey finds 74% of security teams run AI agents in production, but most keep humans approving actions. Treat autonomy as a milestone backed by evidence.",
+      "body": [
+        "Strike48's State of Agentic Security H2 2026 report, a survey of 534 security and IT leaders released November 18, finds 74% of organizations have AI agents in production in the security operations center, up from 36% in its May survey. Autonomy is lagging. Among teams in production, 47% still have a human execute or pre-approve agent actions, and 30% allow high or full autonomy. Teams running agents across multiple use cases grant high or full autonomy at 41%, compared with 8% for single-use-case teams.",
+        "Why it matters: trust follows evidence. Before letting an agent act without approval, 57% want a track record of accuracy in their own environment and 53% want a full audit trail. Data infrastructure is now the top barrier, cited by 31%. The work is shifting too: 87% say their L1 analyst function is changing, and 42% are retraining analysts to supervise agents.",
+        "From a delivery seat, autonomy should be a release milestone, not a launch setting. Start agents in recommend mode, measure their calls against analyst decisions, and widen permissions only when the numbers hold.",
+        "Takeaway: for each SOC agent, write down the accuracy threshold, audit evidence and rollback path needed to promote it to the next autonomy level, and name who signs off."
+      ],
+      "tags": [
+        "Security",
+        "Adoption",
+        "Workforce"
+      ],
+      "sources": [
+        {
+          "title": "Strike48 via Yahoo Finance: Strike48 Survey Finds AI Agent Adoption in the SOC Doubled in Five Months, but Autonomy Lags (November 2026)",
+          "url": "https://finance.yahoo.com/technology/ai/articles/strike48-survey-finds-ai-agent-140000004.html"
+        },
+        {
+          "title": "Strike48: 2026 State of Agentic Security (2026)",
+          "url": "https://www.strike48.com/2026-state-of-agentic-security"
+        }
+      ]
     }
   ]
 }
