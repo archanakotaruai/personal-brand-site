@@ -1023,6 +1023,33 @@
           "url": "https://www.strike48.com/2026-state-of-agentic-security"
         }
       ]
+    },
+    {
+      "slug": "2026-11-27-ai-agents-buy-verify-before-trust",
+      "date": "2026-11-27",
+      "title": "AI agents now sign in and buy. Verify them before you trust them.",
+      "summary": "Cequence data shows AI agents moving from browsing to transacting, while bots posing as agents probe for secrets. Treat an agent's name as a claim to check, not an identity.",
+      "body": [
+        "Cequence's first Agentic AI Security Index, released November 23 and based on agent traffic to sites it protects from May 16 to November 15, finds agent visits that signed in, booked, bought or managed an account rose nearly tenfold, from 1.4% to 13%. At the same retailers, the share of agent visits ending in a purchase rose from 0.2% to 3.0% during early holiday deals. In travel, 59% of agent visits went beyond browsing.",
+        "Why it matters: the abuse is growing alongside the adoption. Traffic from bots posing as AI agents to hunt for secrets finished the period 2,600% higher than in May, and nearly two in three of those visits impersonated Perplexity agents. CSO Online reported in October that one actor posed as roughly 32 AI bots and probed about 90 file paths for credentials and SSH keys.",
+        "From a delivery seat, agent traffic is now a channel, and a channel needs an access policy. A name in a request header costs nothing to fake, so allow and block decisions should rest on verified identity and observed behavior, with an owner for each rule.",
+        "Takeaway: before this holiday season peaks, list which agents may sign in or buy on your sites, how each is verified, and what actions trigger a block."
+      ],
+      "tags": [
+        "Security",
+        "Adoption",
+        "Governance"
+      ],
+      "sources": [
+        {
+          "title": "Cequence Security via GlobeNewswire: AI Agents Now Sign In, Book and Buy for Customers, While Bots Posing as Agents Probe for Secrets (November 2026)",
+          "url": "https://www.globenewswire.com/news-release/2026/11/23/3408504/0/en/ai-agents-now-sign-in-book-and-buy-for-customers-while-bots-posing-as-agents-probe-for-secrets-based-on-cequence-agentic-ai-security-index-report.html"
+        },
+        {
+          "title": "CSO Online: Imposter abused trust in OpenAI, Anthropic, and 30 others to hunt for secrets (October 2026)",
+          "url": "https://www.csoonline.com/article/4242088/imposter-abused-trust-in-openai-anthropic-and-30-others-to-hunt-for-secrets.html"
+        }
+      ]
     }
   ]
 }
