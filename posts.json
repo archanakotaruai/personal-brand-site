@@ -1050,6 +1050,33 @@
           "url": "https://www.csoonline.com/article/4242088/imposter-abused-trust-in-openai-anthropic-and-30-others-to-hunt-for-secrets.html"
         }
       ]
+    },
+    {
+      "slug": "2026-11-28-uae-trains-80000-civil-servants-ai-agents",
+      "date": "2026-11-28",
+      "title": "The UAE is training 80,000 civil servants to work with AI agents",
+      "summary": "The UAE tied its largest government training programme to a goal of moving half its operations to agentic AI in two years. Training counts are inputs; processes moved are the result.",
+      "body": [
+        "On November 27, the UAE government launched partnerships with nine technology companies, including Microsoft, Google Cloud, Oracle, Amazon Web Services and Accenture, as the training workstream of its National Agentic AI Project. Gulf News reports the programme, the government's largest, aims to equip more than 80,000 federal employees with agentic AI skills through courses, workshops and a digital learning platform at several levels.",
+        "Why it matters: the training is tied to a hard target. The government aims to move 50 percent of its operations, procedures and services to models supported by agentic AI within two years. In October, Minister of State for AI Omar Sultan Al Olama described the goal as turning staff into \"super users\" capable of building AI agents.",
+        "From a delivery seat, this is the right order of operations: skills planned alongside the rollout, not after it. But a training count is an input. What decides success is whether each trained team owns a specific process, knows what its agent may do, and can tell when to step in.",
+        "Takeaway: if you are scaling agents, tie every training cohort to a named workflow and a measurable outcome, and track adoption by processes moved, not seats filled."
+      ],
+      "tags": [
+        "Workforce",
+        "Government",
+        "Adoption"
+      ],
+      "sources": [
+        {
+          "title": "Gulf News: UAE launches strategic technology partnerships to equip over 80,000 government employees with Agentic AI skills (November 2026)",
+          "url": "https://gulfnews.com/uae/uae-launches-strategic-technology-partnerships-to-equip-over-80000-government-employees-with-agentic-ai-skills-1.500763153"
+        },
+        {
+          "title": "Gulf News: UAE training 80,000 government employees as AI 'super users', minister says (October 2026)",
+          "url": "https://gulfnews.com/uae/abu-dhabi/uae-training-80000-government-employees-as-ai-super-users-minister-says-1.500700816"
+        }
+      ]
     }
   ]
 }
