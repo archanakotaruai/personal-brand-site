@@ -1077,6 +1077,33 @@
           "url": "https://gulfnews.com/uae/abu-dhabi/uae-training-80000-government-employees-as-ai-super-users-minister-says-1.500700816"
         }
       ]
+    },
+    {
+      "slug": "2026-11-29-india-tender-writes-ai-agent-handoff-rules-into-contract",
+      "date": "2026-11-29",
+      "title": "India's citizen-services tender writes AI agent handoffs into the contract",
+      "summary": "A Digital India Corporation tender requires AI agents to hand off to humans and log their actions, but leaves disclosure and handover times open.",
+      "body": [
+        "On November 27, MediaNama reported that Digital India Corporation, under India's IT ministry, has invited bids for an already-built, AI-enabled omnichannel platform that government clients can order from. One platform would cover voice, IVR, WhatsApp, SMS, email, web chat and social media, with AI agents, human-agent support, CRM and grievance management. Indicative annual volumes include one crore AI digital sessions and 40 lakh AI voice-processing minutes.",
+        "Why it matters: the tender writes some agent rules into the contract. AI agents must hand off to a human when the citizen asks, when a business condition applies, or when the AI fails, and interactions, workflow and API actions, and model and provider details must be logged. Security and audit logs must be kept in India for at least 180 days. It sits alongside the ministry's separate agentic AI platform, which Analytics India Magazine reported in September would start with DigiLocker.",
+        "From a delivery seat, the gaps are as telling as the rules. Per MediaNama, the tender does not require agents to identify themselves, sets no handover response time, and leaves retention and consent to each client order. Those are the details citizens will notice first.",
+        "Takeaway: if you buy agent services, put handoff triggers, a handoff time limit, agent disclosure and log retention in the contract itself, not in a later policy."
+      ],
+      "tags": [
+        "Government",
+        "Governance",
+        "Procurement"
+      ],
+      "sources": [
+        {
+          "title": "MediaNama: Digital India Corporation seeks AI platform for citizen services (November 2026)",
+          "url": "https://www.medianama.com/2026/11/223-government-ai-platform-automate-services/"
+        },
+        {
+          "title": "Analytics India Magazine: MeitY shortlists CoRover, Kyndryl for agentic AI platform (September 2026)",
+          "url": "https://analyticsindiamag.com/ai-news/meity-shortlists-corover-kyndryl-for-agentic-ai-platform-report/"
+        }
+      ]
     }
   ]
 }
