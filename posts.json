@@ -1131,6 +1131,33 @@
           "url": "https://htn.co.uk/2026/11/30/great-ormond-street-launches-agentic-hospital-programme-to-evaluate-potential-for-agentic-ai/"
         }
       ]
+    },
+    {
+      "slug": "2026-12-01-uk-regulator-says-ai-agents-do-not-move-responsibility",
+      "date": "2026-12-01",
+      "title": "The UK regulator says an AI agent does not move responsibility",
+      "summary": "The FCA published good and poor practice for consumer AI agents on November 30: check each agent's mandate, keep consent revocable, and never assume the agent carries the blame.",
+      "body": [
+        "On November 30, the UK Financial Conduct Authority published examples of good practice and areas for improvement for personal AI agents, meaning agents that act autonomously on behalf of consumers. It came six days after a November 24 FCA update on agentic AI, which said existing rules still apply and that senior managers must take reasonable steps to understand the resulting risks. The FCA also plans a dedicated Agentic Policy Sprint.",
+        "Why it matters: this is a regulator turning agent governance into a checklist. For providers, good practice includes explicit and easily revokable consent, transacting limits, regulated open banking instead of asking users for their login details, and testing for unexpected behaviour with traceability and record keeping. For firms on the receiving end, poor practice includes letting agents connect without appropriate controls and assuming an agent's involvement transfers responsibility away from the firm.",
+        "From a delivery seat, the useful line is \"checks on AI agents' mandates.\" Most teams can tell whether a request came from a person or an API. Fewer can tell whether an agent was actually authorised to do what it is asking, and when the customer must approve.",
+        "Takeaway: before an agent touches money or customer data, write down its mandate, its limits and how consent is revoked, and test that each control works."
+      ],
+      "tags": [
+        "Governance",
+        "Financial Services",
+        "Regulation"
+      ],
+      "sources": [
+        {
+          "title": "Regulation Tomorrow (Norton Rose Fulbright): FCA good and poor practice guide on personal AI agents (December 2026)",
+          "url": "https://www.regulationtomorrow.com/2026/12/fca-good-and-poor-practice-guide-on-personal-ai-agents/"
+        },
+        {
+          "title": "Freshfields: Agentic AI: the UK FCA sets out expectations for firms and providers (November 2026)",
+          "url": "https://www.freshfields.com/en/our-thinking/blogs/risk-and-compliance/agentic-ai-the-uk-fca-sets-out-expectations-for-firms-and-providers-102ob2g"
+        }
+      ]
     }
   ]
 }
