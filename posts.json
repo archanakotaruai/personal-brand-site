@@ -1158,6 +1158,33 @@
           "url": "https://www.freshfields.com/en/our-thinking/blogs/risk-and-compliance/agentic-ai-the-uk-fca-sets-out-expectations-for-firms-and-providers-102ob2g"
         }
       ]
+    },
+    {
+      "slug": "2026-12-02-ai-agents-built-but-not-evaluated",
+      "date": "2026-12-02",
+      "title": "Many teams build AI agents. Few can say how well they work.",
+      "summary": "Alibaba Cloud's agent developer survey finds 46% building agents but 18% in production, and 28% with no systematic way to evaluate them.",
+      "body": [
+        "Alibaba Cloud's 2026 Agent Developer Survey Report, covered by Virtualization & Cloud Review on November 30, drew 1,906 valid responses, mostly technology decision-makers, architects, engineers and product managers at developer meetups in Chinese cities. 46% had developed or were developing an agent, up from 36% the year before. Only 18% had one in production, and about 1 in 10 reported task success rates of at least 90%.",
+        "Why it matters: the gap is in operations, not ideas. Manual spot checks were the most common evaluation method at 55%, only 6% used automated evaluation based on execution trajectories, 28% had no systematic evaluation framework, and 16% had never quantified success. Teams that did evaluate were about twice as likely to reach 70% or higher success. That is an association, not proof, and the sample is not representative of global enterprises.",
+        "From a delivery seat, this matches what stalls agent programs. A demo proves an agent can do the task once. Production needs a number someone signs off on, a repeatable test set, and a way to see when that number slips after a model or prompt change.",
+        "Takeaway: before an agent leaves pilot, define its success rate, measure it the same way every release, and make that score a go-live gate."
+      ],
+      "tags": [
+        "Evaluation",
+        "Adoption",
+        "Operations"
+      ],
+      "sources": [
+        {
+          "title": "Virtualization & Cloud Review: Alibaba Survey: Just 18% Put AI Agents in Production as Engineering Gaps Persist (November 2026)",
+          "url": "https://virtualizationreview.com/articles/2026/11/30/alibaba-survey-just-18-percent-put-ai-agents-in-production-as-engineering-gaps-persist.aspx"
+        },
+        {
+          "title": "AlphaSignal: Alibaba Cloud's AI Agent Handbook Reveals Only 10% Hit 90% Task Success (October 2026)",
+          "url": "https://alphasignal.ai/news/alibaba-cloud-s-ai-agent-handbook-reveals-only-10-hit-90-task-success"
+        }
+      ]
     }
   ]
 }
