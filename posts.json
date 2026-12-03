@@ -1185,6 +1185,37 @@
           "url": "https://alphasignal.ai/news/alibaba-cloud-s-ai-agent-handbook-reveals-only-10-hit-90-task-success"
         }
       ]
+    },
+    {
+      "slug": "2026-12-03-ai-agents-cannot-use-unwritten-know-how",
+      "date": "2026-12-03",
+      "title": "AI agents can't use know-how that was never written down",
+      "summary": "An HFS Research-Firstsource study finds 49% of service issues need knowledge outside procedures, yet only 16% of leaders are highly confident their AI agents can reach it.",
+      "body": [
+        "A study from HFS Research and Firstsource, publicized this week, surveyed 101 director-level and above leaders who run customer-facing operations of 250 or more staff. 49% said resolving issues often or almost always requires knowledge missing from documented procedures. Only 17% capture that exception knowledge as work happens, and 55% say it stays with individuals or sits in notes others must search.",
+        "Why it matters: AI agents inherit that gap. 53% build their AI's process context by hand from prompts, SOP extracts and expert workshops, while 23% derive it from operational data. Only 16% are highly confident that AI agents acting directly can reach the context they need, against 46% for employees. 75% say their agents fall back to a human in a quarter or more of interactions. Firstsource sells services in this area, so treat the study as a directional signal.",
+        "From a delivery seat, this is familiar. The answers that close hard cases often live in a senior person's head, not the SOP binder. An agent built on the binder will hand off exactly where the binder runs out, and the fallback rate tells you how much of the job was never described.",
+        "Takeaway: before widening an agent's scope, pick one high-volume journey, log each exception with the decision and its rationale, and have a process owner approve what becomes guidance the agent can use."
+      ],
+      "tags": [
+        "Adoption",
+        "Operations",
+        "Knowledge"
+      ],
+      "sources": [
+        {
+          "title": "HFS Research: Turn every interaction into context your people and AI can use (November 2026)",
+          "url": "https://www.hfsresearch.com/research/context-gap-people-ai/"
+        },
+        {
+          "title": "AI Brief: HFS Research and Firstsource study finds only 16% of leaders highly confident in AI agents' context access (December 2026)",
+          "url": "https://dailyaibrief.com/news/hfs-firstsource-survey-ai-agents-context-gap-Y389ojIs"
+        },
+        {
+          "title": "Business Upturn: Firstsource Solutions study reveals AI agents are outpacing enterprise knowledge (December 2026)",
+          "url": "https://businessupturn.com/business/firstsource-solutions-study-reveals-ai-agents-are-outpacing-enterprise-knowledge/"
+        }
+      ]
     }
   ]
 }
