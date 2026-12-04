@@ -1216,6 +1216,37 @@
           "url": "https://businessupturn.com/business/firstsource-solutions-study-reveals-ai-agents-are-outpacing-enterprise-knowledge/"
         }
       ]
+    },
+    {
+      "slug": "2026-12-04-ai-agent-controls-pay-for-themselves",
+      "date": "2026-12-04",
+      "title": "Only 6% have full control over their AI agents. They report more savings.",
+      "summary": "EY's Trust in Agentic AI survey finds 99% of organizations hit an AI agent issue or near miss, and the 6% with end-to-end controls report savings far more often.",
+      "body": [
+        "EY and Oxford Economics released their first Trust in Agentic AI survey on December 3: 1,754 senior leaders, including 148 government officials, at organizations already using AI agents. 41% let agents make or approve material business decisions, 21% let them initiate financial transactions and 19% let them sign contracts. 99% reported at least one agent issue or near miss needing intervention in the past year.",
+        "Why it matters: only 6% have what EY calls a chain of control, meaning monitoring, detection and recovery across most or all agents. That group stopped each incorrect agent action before it took effect 77% of the time, against 62% for everyone else, and cited time or cost savings as a top outcome 64% versus 39%. EY notes this is correlation, not causation, and the data is self-reported.",
+        "From a delivery seat, the gap is in coverage, not intent. 65% say they can halt an agent immediately and 52% monitor most or all agents live, yet only 23% apply human judgment consistently to every agent. Controls that cover the showcase agents but not the long tail leave the risk where nobody is looking.",
+        "Takeaway: list every agent in production and mark which ones have live monitoring, a tested stop switch and a recovery path. Close those gaps before granting any agent new authority."
+      ],
+      "tags": [
+        "Governance",
+        "ROI",
+        "Adoption"
+      ],
+      "sources": [
+        {
+          "title": "EY via Newswire: EY survey: Organizations with connected AI agent controls more likely to report greater savings and to reinvest in growth (December 2026)",
+          "url": "https://www.newswire.ca/news-releases/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth-838044219.html"
+        },
+        {
+          "title": "AI Brief: EY survey: 41% of organisations let AI agents approve material business decisions (December 2026)",
+          "url": "https://dailyaibrief.com/news/ey-trust-in-agentic-ai-survey-uDnf0ZL4"
+        },
+        {
+          "title": "Wisevoter: EY Survey Finds 99% of Firms Hit AI Agent Issues (December 2026)",
+          "url": "https://wisevoter.com/world/2026/12/03/ey-survey-ai-agent-issues-oversight"
+        }
+      ]
     }
   ]
 }
