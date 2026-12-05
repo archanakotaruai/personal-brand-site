@@ -1247,6 +1247,37 @@
           "url": "https://wisevoter.com/world/2026/12/03/ey-survey-ai-agent-issues-oversight"
         }
       ]
+    },
+    {
+      "slug": "2026-12-05-google-workspace-routes-ai-agents-through-mcp",
+      "date": "2026-12-05",
+      "title": "Google will route AI agents through MCP in February. Map yours now.",
+      "summary": "From February 1, 2027, AI agents reaching Gmail, Drive and other Workspace data must use Google's MCP servers or CLI, under admin-set rules, logs and quotas.",
+      "body": [
+        "Google made its Workspace MCP servers and CLI generally available on November 24 and set a deadline: from February 1, 2027, AI agents that touch Gmail, Drive, Calendar and other Workspace data must connect through them instead of calling REST APIs directly. Agents need their own OAuth client flagged as agentic. Admins get confirmation rules for sensitive actions, agent audit logs and revocation. Paid Scaled-tier billing starts April 1, 2027, and Google says over 99% of active developers fit the free Standard tier.",
+        "Why it matters: a major platform is now writing agent governance into the plumbing. Identity, human confirmation and logging stop being optional add-ons. There are gaps too. Tech Stackups reports the public Gmail server cannot send, reply to or forward email, and a search-only agent gets about 500 searches a day under the Standard quota of 5,000 requests per product.",
+        "From a delivery seat, this is a dated migration, not a policy memo. Every agent or automation that reads a mailbox or a shared drive needs a new client, a quota check and a test against the missing operations. Teams that find their agents in January will be rebuilding under pressure.",
+        "Takeaway: before the holidays, list every agent touching Workspace data, its owner and the actions it performs. Flag any that send email or change sharing, and set admin confirmation rules before users connect anything new."
+      ],
+      "tags": [
+        "Governance",
+        "Standards",
+        "Security"
+      ],
+      "sources": [
+        {
+          "title": "Google Workspace Updates: Simplifying agent access while keeping organizations in control: MCP servers, CLI, standardized usage tiers, and admin policies (November 2026)",
+          "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html"
+        },
+        {
+          "title": "Google Workspace Blog: Built for trust and control: New AI agent protections and developer tools in Google Workspace (November 2026)",
+          "url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace"
+        },
+        {
+          "title": "Tech Stackups: Google Will Make AI Agents Use Its Workspace MCP Servers. The Gmail One Can't Send Email (November 2026)",
+          "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/"
+        }
+      ]
     }
   ]
 }
