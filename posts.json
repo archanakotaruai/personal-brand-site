@@ -1278,6 +1278,33 @@
           "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/"
         }
       ]
+    },
+    {
+      "slug": "2026-12-06-new-york-asks-firms-to-show-their-ai-agent-controls",
+      "date": "2026-12-06",
+      "title": "New York asks financial firms to show how their AI agents are controlled",
+      "summary": "New York's financial regulator opened a 26-question inquiry into consumer-facing AI agents. Answers are due February 16, 2027, and will shape future supervision.",
+      "body": [
+        "On December 3, the New York State Department of Financial Services issued a request for information on consumer-facing agentic AI. It defines an agent as a system that takes a consumer's instructions and uses tools to carry them out with minimal or no human involvement. The letter asks 26 questions across use cases, data, agent actions and controls, and cybersecurity, and responses are due February 16, 2027. DFS cites a forecast that agent-driven retail purchases could reach $1 trillion by 2030.",
+        "Why it matters: this is fact-finding, not a rule, but DFS says the answers will inform potential supervisory and regulatory actions. The questions read like an audit checklist: can you tell a human action from an agent action, where is the consumer's authorization recorded, who keeps the reasoning behind each decision, and how do you monitor agents your vendors run?",
+        "From a delivery seat, most teams can describe what their agent does. Fewer can produce the evidence trail for one specific transaction on request. That gap is a build item, not a policy item, and it belongs in the backlog before launch.",
+        "Takeaway: even outside New York finance, use these 26 questions as a readiness test. Pick one live agent and try to answer questions 11 through 15 with real logs. Whatever you cannot show is your next sprint."
+      ],
+      "tags": [
+        "Governance",
+        "Regulation",
+        "Financial Services"
+      ],
+      "sources": [
+        {
+          "title": "NYDFS: Industry Letter - Request for Information Regarding Consumer-Facing Agentic AI (December 2026)",
+          "url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI"
+        },
+        {
+          "title": "FF News: New York DFS Launches Inquiry into Consumer-Facing Agentic AI in Financial Services (December 2026)",
+          "url": "https://ffnews.com/news/dfs-acting-superintendent-asrow-seeks-information-on-the-use-and-oversight-of-ag-de2ca067"
+        }
+      ]
     }
   ]
 }
