@@ -1305,6 +1305,33 @@
           "url": "https://ffnews.com/news/dfs-acting-superintendent-asrow-seeks-information-on-the-use-and-oversight-of-ag-de2ca067"
         }
       ]
+    },
+    {
+      "slug": "2026-12-07-ai-agent-rules-belong-outside-the-agent",
+      "date": "2026-12-07",
+      "title": "AI agent rules belong outside the agent, not in the prompt",
+      "summary": "AWS's new Greenlight preview enforces agent rules from outside the agent. The harder work is writing rules worth enforcing.",
+      "body": [
+        "At re:Invent on December 1, AWS released Greenlight in preview. It turns rules written in plain language into deterministic checks and enforces them from outside the agent's reasoning loop. The agent cannot see or change the rules, and any action that breaks one is blocked. AWS names Delta Air Lines, Salesforce, ServiceNow and Accenture among the companies looking at it.",
+        "Why it matters: most agent guardrails today live in prompts and model filters, and they work most of the time. Marvin Theimer put the gap plainly to GeekWire: current guardrails work \"99 out of 100 times,\" and at scale \"I need 100 percent.\" When an agent is checking loans or rebooking flights, that one miss in a hundred is the risk register.",
+        "My take as a delivery leader: treat agent rules like any other requirement. They should be written down, versioned, owned and tested. The tooling only proves what you specify; Theimer acknowledged that the proof covers only the rules a company writes, which may not capture everything it intended. So the hard part is old-fashioned work: turning runbooks and policy manuals into explicit statements, and naming who signs off on them.",
+        "One takeaway: before your next agent goes live, list the five actions it must never take. Write them as rules that sit outside the prompt, then test that each one is actually blocked."
+      ],
+      "tags": [
+        "Governance",
+        "Security",
+        "Delivery"
+      ],
+      "sources": [
+        {
+          "title": "GeekWire: With Greenlight, AWS is using math to keep AI agents from going rogue (December 2026)",
+          "url": "https://geekwire.com/2026/with-greenlight-aws-is-using-math-to-keep-ai-agents-from-going-rogue"
+        },
+        {
+          "title": "About Amazon: AWS Greenlight lets organizations trust AI agents with their most complex work (December 2026)",
+          "url": "https://www.aboutamazon.com/md/news/aws/aws-greenlight-automated-reasoning-ai-agents"
+        }
+      ]
     }
   ]
 }
