@@ -1332,6 +1332,33 @@
           "url": "https://www.aboutamazon.com/md/news/aws/aws-greenlight-automated-reasoning-ai-agents"
         }
       ]
+    },
+    {
+      "slug": "2026-12-08-oecd-ai-agents-gains-need-reorganisation",
+      "date": "2026-12-08",
+      "title": "OECD: AI agents add real gains. Few firms reorganise to capture them",
+      "summary": "The OECD finds agentic AI adds a sizeable productivity boost, yet most AI-adopting firms have not changed how they are organised.",
+      "body": [
+        "On December 4 the OECD published its Economic Outlook with a full chapter on AI adoption. It finds that agentic features add a substantial extra productivity gain on top of basic AI use, with estimates of 20-50%, and a total gain of up to 100% in coding. Yet only 6% of adults in the average OECD country use generative AI for work every day, and the adoption gap between large and small firms widened from 23 to 35 percentage points between 2023 and 2025.",
+        "Why it matters: those gains are not yet visible in macro data, which the OECD calls consistent with a productivity J-curve. Part of the reason is organisational. In the United States, 64% of AI-adopting firms have made no organisational adjustments, and in the UK 86% of adopters have not restructured existing job roles.",
+        "My take as a delivery leader: Secretary-General Mathias Cormann put it plainly: \"firms need to reorganise how they work around AI.\" An agent dropped into an unchanged process inherits its handoffs, approvals and queues. The value appears when someone owns the redesign: which steps go away, which roles change, and how the agent's work gets checked.",
+        "One takeaway: for every agent on your roadmap, name one process step it removes and one role whose work changes. If you cannot name either, you are rolling out a tool, not adopting an agent."
+      ],
+      "tags": [
+        "Adoption",
+        "Workforce",
+        "ROI"
+      ],
+      "sources": [
+        {
+          "title": "OECD: Adopting Artificial Intelligence: From technological promise to economic gains, OECD Economic Outlook 2026 Issue 2 (December 2026)",
+          "url": "https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html"
+        },
+        {
+          "title": "OECD: Launch of the OECD Economic Outlook, remarks by Secretary-General Mathias Cormann (December 2026)",
+          "url": "https://www.oecd.org/en/about/news/speech-statements/2026/12/launch-of-the-oecd-economic-outlook-remarks-by-oecd-secretary-general-mathias-cormann.html"
+        }
+      ]
     }
   ]
 }
