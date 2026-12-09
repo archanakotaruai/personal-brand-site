@@ -1359,6 +1359,33 @@
           "url": "https://www.oecd.org/en/about/news/speech-statements/2026/12/launch-of-the-oecd-economic-outlook-remarks-by-oecd-secretary-general-mathias-cormann.html"
         }
       ]
+    },
+    {
+      "slug": "2026-12-09-ai-agent-confidence-outpaces-incident-plans",
+      "date": "2026-12-09",
+      "title": "82% are piloting AI agents. Only 38% have an incident plan.",
+      "summary": "HPE's new survey finds agentic AI pilots and deployments at 82% of enterprises, while confidence in handling agent failures far outruns the procedures to do it.",
+      "body": [
+        "HPE published its third annual AI readiness research on December 9. Across 2,450 senior IT decision-makers surveyed in September, 82% say they are piloting or deploying agentic AI, compared with 48% who were exploring agentic use cases a year earlier. 21% already let autonomous actions run inside production workflows, and 10% allow fully autonomous decisions in select workflows.",
+        "Why it matters: confidence is running ahead of preparation. 93% say they can detect, respond to and recover from unintended AI behaviour, yet only 38% have incident-response procedures in place. The money picture looks similar: 60% report measurable business value, but only 20% can see end-to-end how cost, usage and value connect, and 36% tie AI goals to outcomes with accountable owners.",
+        "My take as a delivery leader: confidence is not a control. Until someone has written down who gets paged, how an agent is paused, and how its actions are reviewed afterward, the 93% is a feeling. The same goes for value: if no one owns the number, no one can defend the budget when the pilot ends.",
+        "One takeaway: before any agent gets production authority, run a tabletop exercise. Pick one realistic failure, walk through detection, pause, rollback and communication, and record who owns each step. If the drill stalls, the agent is not ready for autonomy."
+      ],
+      "tags": [
+        "Adoption",
+        "Governance",
+        "Security"
+      ],
+      "sources": [
+        {
+          "title": "HPE via Business Wire: HPE Research Highlights Agentic AI Deployment Is Moving Faster Than Enterprise Readiness (December 2026)",
+          "url": "https://www.marketminute.com/article/bizwire-2026-12-9-hpe-research-highlights-agentic-ai-deployment-is-moving-faster-than-enterprise-readiness"
+        },
+        {
+          "title": "StockTitan: HPE Survey: 82% Pilot or Deploy Agentic AI (December 2026)",
+          "url": "https://www.stocktitan.net/news/HPE/hpe-research-highlights-agentic-ai-deployment-is-moving-faster-than-bebwq2ndw1r1.html"
+        }
+      ]
     }
   ]
 }
