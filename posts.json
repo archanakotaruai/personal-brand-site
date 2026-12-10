@@ -1386,6 +1386,37 @@
           "url": "https://www.stocktitan.net/news/HPE/hpe-research-highlights-agentic-ai-deployment-is-moving-faster-than-bebwq2ndw1r1.html"
         }
       ]
+    },
+    {
+      "slug": "2026-12-10-ai-agent-incidents-keep-repeating",
+      "date": "2026-12-10",
+      "title": "81% had an AI agent incident. Many saw the same problem return.",
+      "summary": "A new Harness survey of 700 security leaders finds AI agent incidents are common and often repeat, a sign that fixes are not changing the agents' boundaries.",
+      "body": [
+        "Harness released its State of AI Agent Security 2026 research on December 9. Across 700 security leaders and practitioners surveyed by Sapio Research, 81% had an agent-related incident in the past year, and 59% had more than one. 62% had an agent reach data or systems outside its intended scope, and 31% saw that happen repeatedly. 55% had an agent take consequential actions without human approval.",
+        "Why it matters: a repeat incident means the first fix did not change the agent's boundaries. The visibility numbers explain part of it. 87% say they have full visibility into every agent, yet 66% have discovered agents security did not know about, and 71% say employees deploy agents faster than security can assess them.",
+        "My take as a delivery leader: treat every agent incident like a production defect with a root cause and an owner. Patching the prompt or apologising to the affected team is not a fix. The fix is a tighter permission, a new approval gate, or a test that would have caught it, and it should apply to every agent built the same way, not just the one that failed.",
+        "One takeaway: add a single question to your agent post-incident review. What changed so this cannot happen again across the fleet? If the answer is nothing structural, expect the same incident next quarter."
+      ],
+      "tags": [
+        "Security",
+        "Governance",
+        "Operations"
+      ],
+      "sources": [
+        {
+          "title": "Harness: The State of AI Agent Security 2026 (December 2026)",
+          "url": "https://www.harness.io/state-of-ai-agent-security-2026"
+        },
+        {
+          "title": "SD Times: Enterprises Face Growing Threat as AI Agents Repeat Security Incidents, Harness Report Finds (December 2026)",
+          "url": "https://sdtimes.com/agentic-ai/enterprises-face-growing-threat-as-ai-agents-repeat-security-incidents-harness-report-finds/"
+        },
+        {
+          "title": "IT Nerd: New Harness Report Finds AI Agents Are Causing Repeat Security Incidents Inside the Enterprise (December 2026)",
+          "url": "https://itnerd.blog/2026/12/09/new-harness-report-finds-ai-agents-are-causing-repeat-security-incidents-inside-the-enterprise"
+        }
+      ]
     }
   ]
 }
