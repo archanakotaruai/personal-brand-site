@@ -1417,6 +1417,33 @@
           "url": "https://itnerd.blog/2026/12/09/new-harness-report-finds-ai-agents-are-causing-repeat-security-incidents-inside-the-enterprise"
         }
       ]
+    },
+    {
+      "slug": "2026-12-11-insurers-ai-agents-human-checkpoints",
+      "date": "2026-12-11",
+      "title": "Six in ten insurers use AI agents. Most keep a human checkpoint.",
+      "summary": "A Geneva Association survey of 53 insurers finds 60% deploying or scaling agentic AI, mostly semi-autonomous, with workflow redesign the top barrier.",
+      "body": [
+        "The Geneva Association this week published a survey of 53 insurers and reinsurers, run from May to August 2026. About six in ten are deploying or scaling agentic AI: 43% have it in production and 17% are scaling it. Two-thirds of adopters report positive returns, and more than 80% see productivity gains.",
+        "How they do it matters more than how many. 71% of adopters use only semi-autonomous agents that need human approval at set checkpoints, and every insurer scaling agentic AI keeps a human in the loop. The top barrier to scaling is not the technology. It is redesigning workflows (60%), followed by talent gaps (40%). And 80% of production adopters rank ongoing technology costs, such as tokens, among their three largest.",
+        "As a delivery leader, I see a sensible pattern for any regulated industry. Insurers report the most value in software development (70%) and internal knowledge support (60%), ahead of claims (53%) and underwriting triage (50%). Prove the checkpoints on lower-risk internal work, then carry them into customer-facing decisions. Treat each checkpoint as a designed step with a named owner, not a temporary workaround.",
+        "My takeaway: before scaling an agent, write down where a human approves, who that person is, and what the token budget is per case."
+      ],
+      "tags": [
+        "Adoption",
+        "Insurance",
+        "Governance"
+      ],
+      "sources": [
+        {
+          "title": "The Geneva Association: Navigating Agentic AI Adoption in Insurance (December 2026)",
+          "url": "https://www.genevaassociation.org/publication/digital-ai-transformation/navigating-agentic-ai-adoption-insurance"
+        },
+        {
+          "title": "GlobeNewswire: Six in ten insurers already deploying or scaling agentic AI, new Geneva Association report finds (December 2026)",
+          "url": "https://www.globenewswire.com/news-release/2026/12/10/3418919/0/en/six-in-ten-insurers-already-deploying-or-scaling-agentic-ai-new-geneva-association-report-finds.html"
+        }
+      ]
     }
   ]
 }
