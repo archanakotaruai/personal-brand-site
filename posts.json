@@ -1444,6 +1444,37 @@
           "url": "https://www.globenewswire.com/news-release/2026/12/10/3418919/0/en/six-in-ten-insurers-already-deploying-or-scaling-agentic-ai-new-geneva-association-report-finds.html"
         }
       ]
+    },
+    {
+      "slug": "2026-12-12-ai-agents-own-work-accounts-owners",
+      "date": "2026-12-12",
+      "title": "AI agents are getting their own work accounts. Name the owner first.",
+      "summary": "Google began a phased global rollout of its Gemini agent, with team agents that get their own email, Workspace account and a named human owner.",
+      "body": [
+        "On December 9, Google began a phased global rollout of its Gemini agent for work. New self-service Workspace customers get it first, and existing customers will see it in their accounts over the coming weeks. Larger enterprises roll it out through their account teams, with extra residency and compliance controls for regulated industries planned for early 2027. Agents called team minis, in preview and rolling out over the next 10 days, receive their own verified identity, a dedicated email address and a Workspace account, with no default access to private email, chats or files.",
+        "This moves AI agents from a separate project into the tools people already use every day. Google says each mini carries a visible agent badge, a designated human owner, least-privilege access and human approval checkpoints before sensitive actions. A new admin console lets IT inspect, manage or block every agent, owner, connector and plugin, and monitor usage and spending.",
+        "As a delivery leader, I read this as a change-management deadline, not just a product launch. When agents can arrive through a suite update, the controls are only as good as the decisions made before they switch on: who may create one, what gets shared with it, and who approves its actions.",
+        "My takeaway: before agents land in your workspace, publish a one-page rule covering who can create them, who owns each one, and what they may never touch."
+      ],
+      "tags": [
+        "Adoption",
+        "Governance",
+        "Change Management"
+      ],
+      "sources": [
+        {
+          "title": "Google Cloud Blog: What's new with the Gemini agent (December 2026)",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+        },
+        {
+          "title": "Unite.AI: Google Begins Phased Global Rollout of Gemini Agent for Work (December 2026)",
+          "url": "https://www.unite.ai/google-begins-phased-global-rollout-of-gemini-agent-for-work/"
+        },
+        {
+          "title": "PYMNTS: Google Challenges Enterprise Software Rivals With Global AI Agent Rollout (December 2026)",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/google-challenges-enterprise-software-rivals-with-global-ai-agent-rollout/"
+        }
+      ]
     }
   ]
 }
