@@ -1475,6 +1475,33 @@
           "url": "https://www.pymnts.com/news/artificial-intelligence/2026/google-challenges-enterprise-software-rivals-with-global-ai-agent-rollout/"
         }
       ]
+    },
+    {
+      "slug": "2026-12-13-cut-off-compromised-ai-agent-within-an-hour",
+      "date": "2026-12-13",
+      "title": "Most firms need over an hour to cut off a compromised AI agent",
+      "summary": "RSA's survey of 2,551 leaders finds nearly 80% need more than an hour to stop a compromised AI agent, or cannot. Rehearse revocation before go-live.",
+      "body": [
+        "On December 7, RSA published its 2027 ID IQ Report, a survey of 2,551 IT, security, AI, identity and compliance leaders in nine countries. Nearly 80% said they need more than an hour to stop a compromised AI agent, or cannot do it at all. 40.7% say an AI agent has already caused a security incident at their organization, and 53.3% deploy agents faster than they can secure them. Only 33% have more than half of their agents tied to an identifiable human owner.",
+        "Revocation speed tracks with outcomes. Among organizations that need over a week to revoke an agent's access, 70% reported an incident, compared with 22% of those that can revoke within an hour. Incident rates also climb with scale, from 19% for organizations running fewer than 100 agents to 64% for those running more than 10,000.",
+        "As a delivery leader, I treat agent offboarding as a launch requirement, not a cleanup task. An agent often holds tokens, service accounts and connector grants across several systems. If nobody owns it and nobody has practiced pulling those credentials, the first real test happens in the middle of an incident.",
+        "My takeaway: before an agent goes live, name its owner, list every credential it holds, and time a full revocation drill. If it takes more than an hour, fix that before launch."
+      ],
+      "tags": [
+        "Security",
+        "Governance",
+        "Identity"
+      ],
+      "sources": [
+        {
+          "title": "RSA via Business Wire: RSA Research: Nearly 80% of Organizations Need More than an Hour to Stop a Compromised Agent (December 2026)",
+          "url": "https://via.tt.se/pressmeddelande/4676673/rsa-research-nearly-80percent-of-organizations-need-more-than-an-hour-to-stop-a-compromised-agent?publisherId=259167"
+        },
+        {
+          "title": "Help Net Security: $10 million+ losses more common at firms hit by both AI agent and identity incidents (December 2026)",
+          "url": "https://helpnetsecurity.com/2026/12/11/rsa-ai-agent-security-risk-report"
+        }
+      ]
     }
   ]
 }
