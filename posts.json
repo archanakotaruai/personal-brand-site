@@ -1502,6 +1502,33 @@
           "url": "https://helpnetsecurity.com/2026/12/11/rsa-ai-agent-security-risk-report"
         }
       ]
+    },
+    {
+      "slug": "2026-12-14-south-korea-ai-agents-for-every-citizen",
+      "date": "2026-12-14",
+      "title": "South Korea is giving every citizen an AI agent, reachable by phone",
+      "summary": "South Korea opens free AI agents to about 52 million citizens via calls, texts, apps and TV. The lesson for any rollout: meet users in the channels they already use.",
+      "body": [
+        "On December 14, South Korea's government announced that its AI for All service opens to the public on December 15. About 52 million citizens get free access to AI agents that act on their behalf: booking train tickets, issuing government certificates, reserving public facilities, and finding welfare benefits they may qualify for. Three teams, led by SK Telecom, KT and Kakao, built the agents, and the science minister said 51 companies will take part. The government plans to support the program with computing resources and funding through 2030.",
+        "The design choice that stands out is access. People reach the agents by phone call, text message, KakaoTalk, mobile apps or TV, with no new app to download. The stated goal is to lower barriers for older people and those with limited digital access.",
+        "As a delivery leader, I see two lessons. First, adoption follows channels people already use; a new portal is friction. Second, agents that touch government systems for certificates and benefits need clear rules on identity, consent and escalation, and the public coverage so far says little about those safeguards. That is the part I would want published before scale.",
+        "My takeaway: when you roll out an agent, start from the channel your users already trust, and publish how it verifies identity and hands off to a human."
+      ],
+      "tags": [
+        "Government",
+        "Adoption",
+        "Citizen Services"
+      ],
+      "sources": [
+        {
+          "title": "Analytics India Magazine: South Korea Rolls Out Nationwide Agentic AI Service for Citizens (December 2026)",
+          "url": "https://analyticsindiamag.com/ai-news/south-korea-rolls-out-nationwide-agentic-ai-service-for-citizens"
+        },
+        {
+          "title": "The Korea Herald: AI agents developed under gov't-led project unveiled ahead of official release (December 2026)",
+          "url": "https://www.koreaherald.com/article/10969022"
+        }
+      ]
     }
   ]
 }
