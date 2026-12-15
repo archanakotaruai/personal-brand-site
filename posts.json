@@ -1529,6 +1529,37 @@
           "url": "https://www.koreaherald.com/article/10969022"
         }
       ]
+    },
+    {
+      "slug": "2026-12-15-ai-agents-76-percent-enterprise-output-gap-widening",
+      "date": "2026-12-15",
+      "title": "AI agents now drive 76% of enterprise AI output. The gap is widening.",
+      "summary": "OpenAI data shows agentic tools produced 76% of enterprise output tokens in November, while top firms pulled to 8.1x typical firms. Access is not the same as adoption.",
+      "body": [
+        "On December 15, OpenAI published new enterprise usage data. Its agentic products (Codex, ChatGPT Work and Dots) produced 76% of enterprise output tokens in November 2026, up from 38% in May and 3% a year earlier. Agentic share passed half in every industry tracked, from 62% in finance and insurance to 82% in manufacturing. The gap between companies grew too: the top 10% of customers generated 8.1 times the output per active user of typical firms, up from 4.9 times in May.",
+        "The detail matters more than the headline. At frontier firms, 42% of users regularly used skills and 23% used plugins, roughly three to four times the rate at typical firms. More than 30% of weekly users who had permission to connect a plugin never did. These are vendor telemetry figures, not an audit, and tokens are not the same as value.",
+        "As a delivery leader, I read this as an enablement gap more than a technology gap. Permissions are being granted, but habits are not following. Licenses are the easy part. The work is showing teams which repeatable tasks to hand to an agent, packaging those as shared skills, and measuring outcomes instead of usage.",
+        "My takeaway: pull your own usage data this month. Find the people who have agent access but have never connected a tool, and start your enablement there with one real task."
+      ],
+      "tags": [
+        "Adoption",
+        "Workforce",
+        "Change Management"
+      ],
+      "sources": [
+        {
+          "title": "OpenAI: AI use is accelerating. So is the gap between companies. (December 2026)",
+          "url": "https://openai.com/index/enterprise-ai-in-2027/"
+        },
+        {
+          "title": "MLQ.ai: OpenAI says agents made 76% of enterprise output as top firms pull ahead (December 2026)",
+          "url": "https://mlq.ai/news/openai-agentic-tools-hit-76-of-enterprise-output-as-gap-widens-to-81x/"
+        },
+        {
+          "title": "Unite.AI: OpenAI Reports Enterprise AI Usage Gap Widening as Agent Use Grows (December 2026)",
+          "url": "https://www.unite.ai/openai-reports-enterprise-ai-usage-gap-widening-as-agent-use-grows/"
+        }
+      ]
     }
   ]
 }
