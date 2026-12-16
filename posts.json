@@ -1560,6 +1560,37 @@
           "url": "https://www.unite.ai/openai-reports-enterprise-ai-usage-gap-widening-as-agent-use-grows/"
         }
       ]
+    },
+    {
+      "slug": "2026-12-16-ai-agent-attacks-state-unemployment-systems",
+      "date": "2026-12-16",
+      "title": "AI agent attacks hit 17 states' jobless systems. Plan for agent-speed fraud.",
+      "summary": "Suspected AI attacks hit unemployment systems in at least 17 states, and seven took portals offline. Public services need controls that work at agent speed.",
+      "body": [
+        "Starting December 4, suspected AI-enabled attacks hit unemployment systems in at least 17 U.S. states over six days, and at least seven states took their portals offline, according to an AP source. Officials saw spikes in claims from deceased people and an unusual number of changes to claimants' email and banking details. The Labor Department has described an open criminal investigation. Fortune, republishing an analysis from The Conversation, notes that agentic tools such as the repurposed Artex platform can turn a break-in that once took months into one that takes hours.",
+        "This matters for anyone putting services online, not just security teams. Attribution is still unclear, but the pattern is familiar: agents can probe and act faster than a weekly fraud review or a manual approval queue can respond. One industry expert urged agencies to block AI agents for now.",
+        "As a delivery leader, I would not treat a blanket block as the plan. Legitimate agents are coming to these same front doors. The work is knowing which actions are high risk, such as a bank detail change, and putting verification and rate limits on those specific steps. Some states also told claimants to call instead, which only works if that path was staffed and rehearsed.",
+        "My takeaway: list the three account changes in your service that move money, and test whether you could spot and pause a surge in them within an hour."
+      ],
+      "tags": [
+        "Security",
+        "Government",
+        "Governance"
+      ],
+      "sources": [
+        {
+          "title": "ABC News (AP): AI attacks hit at least 17 states' unemployment systems and 7 take portals offline (December 2026)",
+          "url": "https://abcnews.com/US/wireStory/ai-attacks-hit-17-states-unemployment-systems-7-138804384"
+        },
+        {
+          "title": "CBS News: Suspected AI cyberattacks hit multiple state unemployment websites (December 2026)",
+          "url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
+        },
+        {
+          "title": "Fortune: AI attacks hit jobless systems in at least 17 states this month (December 2026)",
+          "url": "https://fortune.com/2026/12/12/ai-cyberattacks-unemployment-systems-17-states-artex/"
+        }
+      ]
     }
   ]
 }
