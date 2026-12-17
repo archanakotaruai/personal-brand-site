@@ -1591,6 +1591,33 @@
           "url": "https://fortune.com/2026/12/12/ai-cyberattacks-unemployment-systems-17-states-artex/"
         }
       ]
+    },
+    {
+      "slug": "2026-12-17-more-ai-agents-not-more-output",
+      "date": "2026-12-17",
+      "title": "More AI agents does not mean more output. Measure outcomes, not chatter.",
+      "summary": "Anthropic now runs about 43,000 agents at once and over 99% of its channel messages involve an agent. Its own data shows volume overstates the gains.",
+      "body": [
+        "On December 15, Anthropic published data from its own heavy use of AI agents. In October, about 43,000 agents ran at once, against roughly 5,300 employees. In March, 97% of messages in its public channels were to or from a person; by October, over 99% were to or from an agent. On one day, one agent team asked another for permission 61,435 times, then added 11 agents to process the paperwork.",
+        "The gains are real, but they do not scale evenly. Across 14 internal tests, Anthropic's team scaling factor ranged from 0.38 to 0.91, and the report says message and code volume almost certainly overstates how much more productive agents are. TechCrunch calls this a busywork problem, citing an informal test where a solo agent beat five-agent swarms on math problems.",
+        "As a delivery leader, I would not report agent counts or message volume as progress. Those are activity metrics, the same trap as counting emails sent. The tighter limit is review: Anthropic estimated that by May an engineer would need over 10 workweeks to read what their agents wrote in one workweek.",
+        "My takeaway: for each agent workflow, pick one outcome metric, baseline it with a single agent, and add more agents only when time to that outcome actually drops."
+      ],
+      "tags": [
+        "Adoption",
+        "ROI",
+        "Evaluation"
+      ],
+      "sources": [
+        {
+          "title": "Anthropic: Evidence from scaling agents at Anthropic (December 2026)",
+          "url": "https://www.anthropic.com/institute/scaling-agents"
+        },
+        {
+          "title": "TechCrunch: AI agents are running into a busywork problem (December 2026)",
+          "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
+        }
+      ]
     }
   ]
 }
