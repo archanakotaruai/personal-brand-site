@@ -1618,6 +1618,37 @@
           "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
         }
       ]
+    },
+    {
+      "slug": "2026-12-18-security-holding-ai-agents-back-narrow-permissions",
+      "date": "2026-12-18",
+      "title": "Security is holding AI agents back. Narrow permissions close the gaps.",
+      "summary": "81% of surveyed leaders held AI agents back from production over security or compliance. Agents with human-level access had twice the rate of control gaps.",
+      "body": [
+        "This week, two surveys put numbers on why AI agents stall before production. Ory's December research, covering 101 North American CIOs, CTOs, CISOs and security leaders, found 81% had delayed or held back agents from production in the past 12 months over security or compliance concerns. 47% give agents permissions equal to or broader than the employees they support, and 51% of those lacked at least one of five foundational controls, versus 24% of organizations with tightly scoped permissions.",
+        "Keeper Security's December 17 report, based on 307 cybersecurity practitioners, points the same way: 55% of U.S. organizations, and up to 80% internationally, do not consistently manage AI agents as privileged identities. Only 28% of U.S. respondents report full visibility into non-human identities.",
+        "As a delivery leader, I read this as a schedule problem as much as a security one. When an agent inherits a person's full access, the security review has no clean boundary to approve, so go-live slips. Confidence is not a substitute: 52% of Ory respondents who said their agents were under control could not confirm all five capabilities.",
+        "My takeaway: scope each agent's access to its task before the security review, not after, and bring the evidence with you: which agent it is, what it can touch, and how access is revoked."
+      ],
+      "tags": [
+        "Security",
+        "Governance",
+        "Adoption"
+      ],
+      "sources": [
+        {
+          "title": "Ory: 81% of Firms Delay AI Agents Over Security and Compliance (December 2026)",
+          "url": "https://www.ory.com/blog/ory-research-ai-agents-delayed-over-security-compliance-concerns"
+        },
+        {
+          "title": "VMblog: AI agents with human-level access linked to more than twice the rate of critical security control gaps (December 2026)",
+          "url": "https://vmblog.com/news/ai-agents-with-human-level-access-linked-to-more-than-twice-the-rate-of-critical-security-control-gaps/"
+        },
+        {
+          "title": "Keeper Security via PR Newswire: Insight Report Reveals Global AI Governance Gap as Autonomous Agents Redefine Enterprise Risk (December 2026)",
+          "url": "https://www.prnewswire.com/news-releases/keeper-security-insight-report-reveals-global-ai-governance-gap-as-autonomous-agents-redefine-enterprise-risk-302970175.html"
+        }
+      ]
     }
   ]
 }
