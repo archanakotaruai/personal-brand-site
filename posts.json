@@ -1649,6 +1649,37 @@
           "url": "https://www.prnewswire.com/news-releases/keeper-security-insight-report-reveals-global-ai-governance-gap-as-autonomous-agents-redefine-enterprise-risk-302970175.html"
         }
       ]
+    },
+    {
+      "slug": "2026-12-19-customer-ai-agents-will-find-policy-gaps",
+      "date": "2026-12-19",
+      "title": "Customers' AI agents will find your policy gaps. Write the rules down.",
+      "summary": "Gartner predicts 25% of customers will use personal AI to pursue service issues by 2028, exposing conflicting policies and undocumented exceptions.",
+      "body": [
+        "On December 14, Gartner predicted that by 2028, 25% of customers will use personal AI to start service issues they previously lacked the time, knowledge or persistence to pursue. These tools can find refunds, credits, exceptions and appeals, compare answers across channels, and keep escalating. Gartner also predicts that by 2029, 80% of service leaders will face growing \"decision debt\": conflicting policies, undocumented exceptions, and decisions that depend on individual employee judgment.",
+        "The shift is already visible. Gartner's July survey of 3,566 customers found they are about three times more likely to use third-party GenAI tools than company-provided chatbots. In the UK, the Financial Ombudsman has said that, in a small sample, up to a third of responses to its initial assessments appeared AI-generated or heavily AI-assisted.",
+        "As a delivery leader, I see this as adoption on the receiving end. Most agent programs plan for the agents we deploy. Few plan for the agents our customers send. When a policy lives in one experienced employee's head, a customer's AI that asks the same question five ways will find the inconsistency before an audit does.",
+        "My takeaway: before scaling service AI, write down customer entitlements and exception criteria, name an owner for each customer-facing policy, and log every case where two channels gave different answers. Then decide how you will verify that an incoming AI is authorized to act for the customer."
+      ],
+      "tags": [
+        "Adoption",
+        "Governance",
+        "Customer Service"
+      ],
+      "sources": [
+        {
+          "title": "Gartner: Gartner Predicts 25% of Customers Will Use Personal AI to Initiate Service Issues by 2028 (December 2026)",
+          "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-14-gartner-predicts-25-percent-of-customers-will-use-personal-ai-to-initiate-service-issues-by-2028"
+        },
+        {
+          "title": "Gartner: Survey Finds Customers Are Three Times More Likely to Use Third-Party GenAI Than Company-Provided Chatbots for Customer Service (July 2026)",
+          "url": "https://www.gartner.com/en/newsroom/press-releases/2026-07-08-gartner-survey-finds-customers-are-three-times-more-likely-to-use-third-party-genai-than-company-provided-chatbots-for-customer-service"
+        },
+        {
+          "title": "CXM World: AI-Generated Complaints: Gartner Warns of Decision Debt (December 2026)",
+          "url": "https://cxm.world/customer-experience/ai-generated-complaints-gartner-decision-debt/"
+        }
+      ]
     }
   ]
 }
