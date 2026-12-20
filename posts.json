@@ -1680,6 +1680,37 @@
           "url": "https://cxm.world/customer-experience/ai-generated-complaints-gartner-decision-debt/"
         }
       ]
+    },
+    {
+      "slug": "2026-12-20-ai-agent-vendors-pledge-portable-context",
+      "date": "2026-12-20",
+      "title": "AI agent vendors pledge portable context. Memory stays behind.",
+      "summary": "OpenAI, Microsoft, NVIDIA and Notion committed to standards for moving agent instructions and skills between tools. Treat it as a direction, and own your context now.",
+      "body": [
+        "On December 7, OpenAI, Microsoft, NVIDIA and Notion published a joint letter called Interoperable Context. They commit to standards that let customers carry instructions, skills, plugins, knowledge bases and documents between AI agents, starting from MCP, AGENTS.md, Agent Skills and Agent Plugins. Conversation histories, memories and personalization are excluded. Notion co-founder Ivan Zhao reported that agents now create roughly half the pages in Notion and that MCP volume grew about sixtyfold this year.",
+        "This matters because the context an agent runs on is becoming the real switching cost. The letter has no deadline, no technical specification and no compliance check. Constellation Research notes that many vendors did not sign, because context layers work as a moat around customer data.",
+        "As a delivery leader, I treat a pledge as a direction, not a contract. Teams are already writing agent instructions and skills inside each tool, and that work is an asset. If it lives only in one vendor's format, every future platform decision gets more expensive.",
+        "My takeaway: inventory where your agent instructions, skills and knowledge sources live, keep a copy in plain, version-controlled files you own, and add context export to your agent procurement checklist. Then plan for rebuilding memory when you switch, because it will not travel."
+      ],
+      "tags": [
+        "Adoption",
+        "Interoperability",
+        "Standards"
+      ],
+      "sources": [
+        {
+          "title": "Unite.AI: OpenAI, Microsoft, NVIDIA and Notion Commit to Interoperable Agent Context (December 2026)",
+          "url": "https://www.unite.ai/openai-commits-to-interoperable-context-standards-for-ai-agents/"
+        },
+        {
+          "title": "i-SCOOP: OpenAI, Microsoft, Nvidia and Notion commit to interoperable context, and the memory your AI agent built stays behind (December 2026)",
+          "url": "https://www.i-scoop.eu/interoperable-context/"
+        },
+        {
+          "title": "Constellation Research: Interoperable context sounds great, but vendors will balk (December 2026)",
+          "url": "https://www.constellationr.com/insights/news/interoperable-context-sounds-great-vendors-will-balk"
+        }
+      ]
     }
   ]
 }
