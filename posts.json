@@ -1711,6 +1711,37 @@
           "url": "https://www.constellationr.com/insights/news/interoperable-context-sounds-great-vendors-will-balk"
         }
       ]
+    },
+    {
+      "slug": "2026-12-21-checking-ai-agent-work-costs-more-than-doing-it",
+      "date": "2026-12-21",
+      "title": "58% say checking an AI agent's work takes more effort than doing it",
+      "summary": "EY's survey of 21,500 employees finds AI use near universal, but most say reviewing agent output costs more than it saves. Design the review step, or the gains leak away.",
+      "body": [
+        "In December, EY released its 2026 Work Reimagined Study, based on 21,500 employees in more than 70 countries and 19 sectors, surveyed in August and September. AI use at work reached 95%, and daily use rose to 68% from 23% in 2024. But 58% said checking AI agents' work takes more effort than doing the work themselves. Only 35% have seen workflows redesigned around AI, 63% say their organization still needs to redesign work, and 69% face AI token or cost limits.",
+        "This matters because review is where agent value leaks out. If a person must re-read, re-check and redo an agent's output, the time saved on drafting is spent on verification, and the business case quietly disappears. EY's Kim Billeter put it plainly: \"AI transformation is an enterprise program, not an individual sport.\"",
+        "As a delivery leader, I treat review effort as a design requirement, not a side effect. Much of the pain comes from agents handing back finished-looking work with no trail: no sources, no record of checks run, no flag on what is uncertain. People then verify everything, because they cannot tell what to trust.",
+        "My takeaway: in every agent pilot, time the human review step and set a target for it. Require the agent to show its sources, the checks it ran and the items it is unsure about, so reviewers check exceptions instead of everything. If review still takes longer than the task, redesign the workflow before you scale it."
+      ],
+      "tags": [
+        "Adoption",
+        "Workforce",
+        "Change Management"
+      ],
+      "sources": [
+        {
+          "title": "EY: EY study finds AI is everywhere, but value is lost where work hasn't been redesigned (December 2026)",
+          "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+        },
+        {
+          "title": "IT Brief Australia: EY warns workplace AI use is racing ahead of redesign (December 2026)",
+          "url": "https://itbrief.com.au/story/ey-warns-workplace-ai-use-is-racing-ahead-of-redesign"
+        },
+        {
+          "title": "MLQ.ai: EY study: 58% of employees say checking AI agents takes more effort (December 2026)",
+          "url": "https://mlq.ai/news/ey-study-58-of-employees-say-checking-ai-agents-takes-more-effort/"
+        }
+      ]
     }
   ]
 }
