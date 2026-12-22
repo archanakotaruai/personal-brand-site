@@ -1742,6 +1742,33 @@
           "url": "https://mlq.ai/news/ey-study-58-of-employees-say-checking-ai-agents-takes-more-effort/"
         }
       ]
+    },
+    {
+      "slug": "2026-12-22-opm-ai-agent-16000-calls-a-third-became-tickets",
+      "date": "2026-12-22",
+      "title": "OPM's AI agent took 16,000 calls on day one. A third became tickets.",
+      "summary": "OPM's retirement line now answers every caller with an AI agent. Day one split three ways: resolved, handed to a person, ticketed. The ticket queue is the real test.",
+      "body": [
+        "This month, the U.S. Office of Personnel Management's retirement services division launched Grant, an AI agent that now answers every call to its retirement line. In its first 24 hours it fielded about 16,000 calls. OPM says about a third of requests were fully resolved by the agent, another third were transferred to a person and resolved, and the rest got tickets for later processing. Before launch, roughly three in four callers heard a busy message and were told to call back.",
+        "This matters because it is a real public-service deployment at scale, built in months by an office that lost about a third of its workforce in 2025. The agent now answers the phone. Whether service improves depends on what happens after the handoff. NARFE's John Hatton said it is \"too soon to know the quality of the customer experience.\"",
+        "As a delivery leader, I read that three-way split as the real scorecard. The ticket queue is where trust is won or lost. An agent that answers instantly and then parks a third of requests has moved the wait, not removed it, unless every ticket has an owner and a closing target. OPM's leader was candid: \"We've got a long way to go.\"",
+        "My takeaway: before a contact-center agent goes live, define what \"resolved\" means, set a closing time for every ticket it creates, and guarantee a person for sensitive cases such as death reports. Then report all three numbers every week, not just the first."
+      ],
+      "tags": [
+        "Adoption",
+        "Government",
+        "Customer Service"
+      ],
+      "sources": [
+        {
+          "title": "Federal News Network: OPM retirement office launches AI agent to ease customer service challenges (December 2026)",
+          "url": "https://federalnewsnetwork.com/artificial-intelligence/2026/12/opm-retirement-office-launches-ai-agent-to-ease-customer-service-challenges/"
+        },
+        {
+          "title": "CXM Magazine: AI Customer Service Agent: OPM Leaves a Third on a Ticket (December 2026)",
+          "url": "https://cxm.world/customer-experience/ai-customer-service-agent-opm-retirement-calls/"
+        }
+      ]
     }
   ]
 }
