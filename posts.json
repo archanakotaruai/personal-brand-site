@@ -1800,6 +1800,37 @@
           "url": "https://cio.eletsonline.com/artificial-intelligence/anthropic-ai-agents-metr-audit/77402/"
         }
       ]
+    },
+    {
+      "slug": "2026-12-24-uk-orders-meta-to-keep-whatsapp-open-to-rival-ai-agents",
+      "date": "2026-12-24",
+      "title": "The UK kept WhatsApp open to rival AI agents. Plan for the next channel risk.",
+      "summary": "The CMA ordered Meta to let rival AI agents keep operating on WhatsApp during its investigation. Teams running agents in channels they don't control should plan a fallback.",
+      "body": [
+        "On December 14, the UK Competition and Markets Authority ordered Meta to let rival AI agents keep operating on WhatsApp while it investigates whether Meta is blocking competitors. The interim measures restore access on the terms available before the investigation opened on December 9. Meta had five working days to change its Business Platform terms and 15 working days to report on compliance. Penalties for not complying can reach 5% of worldwide turnover. Meta says intervention is not needed and that people can reach AI assistants through apps, devices and websites.",
+        "This matters because many organizations are putting customer-facing agents into messaging channels they do not control. The platform owner can change the rules, and now also runs its own competing agent. A regulator stepped in here, but the order is temporary and the investigation has not reached a finding.",
+        "As a delivery leader, I treat a third-party channel as a dependency with its own risk register entry. If an agent's main path to customers can be switched off by someone else's policy change, that is a single point of failure, not a distribution strategy.",
+        "My takeaway: for every agent that reaches customers, list the channels it depends on, who controls their terms, and how much notice you would get. Keep at least one fallback channel you own, and test the switch before you need it."
+      ],
+      "tags": [
+        "Adoption",
+        "Interoperability",
+        "Governance"
+      ],
+      "sources": [
+        {
+          "title": "GOV.UK (CMA): CMA orders Meta to allow rival AI agents access to WhatsApp (December 2026)",
+          "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
+        },
+        {
+          "title": "TechRepublic: CMA Orders Meta to Allow Rival AI Agents on WhatsApp (December 2026)",
+          "url": "https://techrepublic.com/article/news-uk-cma-meta-whatsapp-rival-ai-agents-emea"
+        },
+        {
+          "title": "TimesLIVE (Reuters): British competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp (December 2026)",
+          "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-15-british-competition-watchdog-orders-meta-to-allow-rival-ai-agents-to-operate-on-whatsapp/"
+        }
+      ]
     }
   ]
 }
