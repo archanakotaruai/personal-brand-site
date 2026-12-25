@@ -1831,6 +1831,33 @@
           "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-15-british-competition-watchdog-orders-meta-to-allow-rival-ai-agents-to-operate-on-whatsapp/"
         }
       ]
+    },
+    {
+      "slug": "2026-12-25-seven-uk-departments-let-staff-use-ai-agents",
+      "date": "2026-12-25",
+      "title": "Seven UK departments let staff use AI agents. None said how many do.",
+      "summary": "Seven UK departments told Parliament civil servants may use AI agents, under conditions. None reported usage. Approve the measurement along with the permission.",
+      "body": [
+        "In written answers to Parliament this month, seven UK government departments, including Justice, Education and the Foreign Office, said civil servants may use AI agents. The conditions vary. The energy department requires officials to review outputs and take the decisions. Another department requires training before staff can create agents and says most of its capabilities are still in trial or beta. None of the seven said how many staff actually use agents.",
+        "The wider numbers show why that gap matters. A minister told the Lords that GOV.UK had 2.8 million visits from AI assistants between July and September, four times the level a year earlier, and the government plans to trial \"agent-ready\" tooling with departments in 2027. Meanwhile, a Copilot trial's self-reported saving of 26 minutes a day came out at 19 minutes when measured against a comparison group.",
+        "As a delivery leader, I read a permission without a usage count as a policy, not an adoption. If you cannot say who is running agents and on which tasks, you cannot govern them, and you cannot prove the benefit. The 26-versus-19 gap is also a reminder that self-reported time savings tend to run high.",
+        "My takeaway: when you approve AI agents, approve the measurement with them. Track how many people use agents and for which tasks, and measure the benefit against a comparison group, not a survey."
+      ],
+      "tags": [
+        "Adoption",
+        "Government",
+        "Governance"
+      ],
+      "sources": [
+        {
+          "title": "PPC Land: Seven UK departments clear civil servants to use AI agents (December 2026)",
+          "url": "https://ppc.land/seven-uk-departments-clear-civil-servants-to-use-ai-agents/"
+        },
+        {
+          "title": "Resultsense: Seven departments clear civil servants to use AI agents (December 2026)",
+          "url": "https://www.resultsense.com/news/2026-12-22-seven-departments-civil-servants-ai-agents"
+        }
+      ]
     }
   ]
 }
