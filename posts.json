@@ -1858,6 +1858,33 @@
           "url": "https://www.resultsense.com/news/2026-12-22-seven-departments-civil-servants-ai-agents"
         }
       ]
+    },
+    {
+      "slug": "2026-12-26-ai-agents-reach-production-where-finance-can-trace-the-cost",
+      "date": "2026-12-26",
+      "title": "AI agents reach production faster where finance can trace the cost",
+      "summary": "A Broadcom survey of 409 executives found agents reach production more often where AI costs are audit-ready. Make cost attribution part of the delivery plan.",
+      "body": [
+        "A survey by Dimensional Research for Broadcom ValueOps, published this month, polled 409 technology and finance executives across five continents. Sixty percent lead teams with AI agents in production. But only 54% can track return on AI spending, 49% feel confident explaining that return to their board, and 38% still track AI finances manually in spreadsheets.",
+        "The most useful finding is the split. Among organizations whose finance teams have audit-ready cost attribution, 66% have agents in production, against 50% of those without it. The survey is self-reported and shows correlation, not cause, but the pattern is plausible: agents with traceable costs are easier to approve, defend and scale.",
+        "As a delivery leader, I see cost attribution treated as a finance clean-up task after go-live. That is backwards. If you cannot say what an agent costs per task, including tokens, licenses and infrastructure, you cannot compare it with the human process it replaces, and the business case stalls at the next budget review. Only 51% of respondents compare agent costs with a person doing the same task.",
+        "My takeaway: tag every agent with a cost center and a unit cost before it reaches production, and report cost per completed task alongside quality. It turns an experiment into something finance can sign off."
+      ],
+      "tags": [
+        "ROI",
+        "Governance",
+        "Adoption"
+      ],
+      "sources": [
+        {
+          "title": "SD Times: 2027 trends in AI tokenomics: How financial governance accelerates AI value (December 2026)",
+          "url": "https://sdtimes.com/ai/2027-trends-in-ai-tokenomics-how-financial-governance-accelerates-ai-value/"
+        },
+        {
+          "title": "Techstrong.ai: Survey surfaces lots more focus on reining in AI costs (December 2026)",
+          "url": "https://techstrong.ai/ai-governance/survey-surfaces-lots-more-focus-on-reining-in-ai-costs/"
+        }
+      ]
     }
   ]
 }
