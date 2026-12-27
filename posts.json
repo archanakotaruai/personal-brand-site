@@ -1885,6 +1885,33 @@
           "url": "https://techstrong.ai/ai-governance/survey-surfaces-lots-more-focus-on-reining-in-ai-costs/"
         }
       ]
+    },
+    {
+      "slug": "2026-12-27-half-of-small-businesses-use-ai-agents-most-lack-setup-skills",
+      "date": "2026-12-27",
+      "title": "Half of small businesses use AI agents. Most lack the skills to set them up.",
+      "summary": "Salesforce surveyed 3,100 small business leaders: 50% use AI agents, but 54% lack the in-house expertise to set them up. Buy the setup knowledge along with the agent.",
+      "body": [
+        "Salesforce's seventh Small and Medium Business Trends Report, published this month, surveyed 3,100 leaders of companies with 300 or fewer employees across 18 markets. Half say their companies use AI agents today, and 94% use them or expect to within two years. But 54% say setting up agents takes more technical expertise than they have in-house, including 53% of those already running them.",
+        "Small firms rarely have a platform team to absorb that gap. The upside shows in the same data: agent users were more likely than other AI users to say output meets their quality standards, 93% against 79%, and firms that connected AI to their collaboration tools reported 91% against 79%. The survey is vendor-run and self-reported, so read it as direction, not proof.",
+        "As a delivery leader, I see the 53% figure as the one that matters. Companies are running agents they could not have configured themselves, which usually means vendor defaults on permissions, data access and escalation. Those defaults become the operating model unless someone owns them. And with 68% of AI users saying output usually needs editing, the human review step is still doing real work.",
+        "My takeaway: if you buy an agent you cannot build, buy the setup knowledge too. Before go-live, ask the vendor for a written configuration record, and name an owner on your side who can explain it."
+      ],
+      "tags": [
+        "Adoption",
+        "Workforce",
+        "Small Business"
+      ],
+      "sources": [
+        {
+          "title": "Salesforce: SMB Leaders Say AI Helps Them Stay Competitive and Lean, Even as 54% Lack In-House Agent-Building Expertise (December 2026)",
+          "url": "https://salesforce.com/news/stories/smb-ai-trends"
+        },
+        {
+          "title": "Avekko: Small business AI agent skills gap, Salesforce SMB Trends Report 2026 (December 2026)",
+          "url": "https://avekko.com/insights/small-business-ai-agent-skills-gap-salesforce-smb-report-2026"
+        }
+      ]
     }
   ]
 }
