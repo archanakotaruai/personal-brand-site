@@ -1912,6 +1912,33 @@
           "url": "https://avekko.com/insights/small-business-ai-agent-skills-gap-salesforce-smb-report-2026"
         }
       ]
+    },
+    {
+      "slug": "2026-12-28-workers-bring-their-own-ai-agents-approval-is-not-enough",
+      "date": "2026-12-28",
+      "title": "Workers bring their own AI agents. Approving a tool is not enough.",
+      "summary": "A nexos.ai survey of 1,002 US workers found 59% used unapproved AI, about one in six used their own agents, and 81% with approved AI still went outside it.",
+      "body": [
+        "A nexos.ai survey of 1,002 US employees, fielded by Cint in November and reported this month, found 59% used an AI tool for work in the past year that their employer had not provided or approved. Of those, 29% used AI agents or assistants, about one in six workers overall. Half used their own tools at least daily, and 26% paid for them.",
+        "The figure that stands out: 81% of employees whose employer already provided or approved AI still used an unapproved tool. Another 22% said their employer had no AI policy, and 17% did not know if one existed. The survey is vendor-run and self-reported, and this is its first year asking about agents, so there is no trend yet.",
+        "As a delivery leader, I read this as an adoption problem, not only a security one. An approved tool that is slower or less familiar loses to the one people already know; 42% cited familiarity and 37% said their own tools were faster or easier. A personal agent can act on work data with no owner, no logs and no way to switch it off.",
+        "My takeaway: measure the approved option against what people actually use. Ask teams which agents they rely on, then make the sanctioned one the easiest path, with a clear policy everyone can find."
+      ],
+      "tags": [
+        "Adoption",
+        "Governance",
+        "Workforce"
+      ],
+      "sources": [
+        {
+          "title": "Unite.AI: Nexos.ai Survey Finds About One in Six Workers Bring Their Own AI Agents (December 2026)",
+          "url": "https://www.unite.ai/nexos-ai-survey-personal-ai-agents-at-work/"
+        },
+        {
+          "title": "Journal of Accountancy: Employees are relying on personal AI tools at work (December 2026)",
+          "url": "https://www.journalofaccountancy.com/news/2026/dec/employees-are-relying-on-personal-ai-tools-at-work/"
+        }
+      ]
     }
   ]
 }
