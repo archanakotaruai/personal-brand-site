@@ -1939,6 +1939,33 @@
           "url": "https://www.journalofaccountancy.com/news/2026/dec/employees-are-relying-on-personal-ai-tools-at-work/"
         }
       ]
+    },
+    {
+      "slug": "2026-12-29-firms-manage-ai-agents-like-staff-hiring-slows-first",
+      "date": "2026-12-29",
+      "title": "Firms now manage AI agents like staff. Hiring is slowing first.",
+      "summary": "A TECHnalysis Research survey of 1,006 US tech decision-makers found 74% run AI agents in production, 26% treat them as digital employees, and 20% have slowed or avoided hiring.",
+      "body": [
+        "TECHnalysis Research surveyed 1,006 technology decision-makers at medium and large US enterprises across 10 industries. 74% have AI agents in production, 46% across multiple departments. 26% already treat agents as digital employees with defined roles and performance tracking, and another 30% are moving that way.",
+        "The workforce effect shows up in hiring first. 20% have slowed or avoided hiring because of agents, while 12% have cut headcount in at least one area. Over the next 24 months, 42% expect some reduction and 15% expect net growth. Oversight is still the norm: 61% rely on human oversight, and only 7% run fully autonomous agents. The data is self-reported and the full report is paid, so treat it as directional.",
+        "As a delivery leader, I see a gap. If an agent holds a role, it needs what a new hire gets: a manager, a scope and a performance review. Yet of 14 governance policies tracked, only monitoring agent performance and quality passed 40%, at 42%. Quietly not backfilling roles can also remove the people who would catch an agent's mistakes and the junior staff who would learn the work.",
+        "My takeaway: before you leave a role unfilled because an agent covers it, write that agent's job description, name its manager, and decide who keeps the know-how the role used to build."
+      ],
+      "tags": [
+        "Adoption",
+        "Workforce",
+        "Governance"
+      ],
+      "sources": [
+        {
+          "title": "TechSpot: 74% of enterprises have agentic AI in production, and 42% expect to cut headcount because of it (December 2026)",
+          "url": "https://www.techspot.com/news/114822-74-enterprises-have-agentic-ai-production-42-expect.html"
+        },
+        {
+          "title": "ZME Science: Companies Are Already Treating AI Agents Like Employees and Hiring Fewer Humans (December 2026)",
+          "url": "https://www.zmescience.com/future/companies-are-already-treating-ai-agents-like-employees-and-hiring-fewer-humans-even-when-they-dont-trust-ai/"
+        }
+      ]
     }
   ]
 }
