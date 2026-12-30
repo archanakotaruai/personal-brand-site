@@ -1966,6 +1966,33 @@
           "url": "https://www.zmescience.com/future/companies-are-already-treating-ai-agents-like-employees-and-hiring-fewer-humans-even-when-they-dont-trust-ai/"
         }
       ]
+    },
+    {
+      "slug": "2026-12-30-coding-agents-upgraded-a-state-id-system-engineers-signed-off",
+      "date": "2026-12-30",
+      "title": "Coding agents upgraded a state ID system. Engineers signed off each step.",
+      "summary": "Idemia used AWS's Kiro coding agent to modernize a legacy service behind a US state's identity system, finishing features about 69% faster with engineer approval at every stage.",
+      "body": [
+        "Idemia Civil Identity used AWS's Kiro coding agent to modernize a legacy Java 8 service behind the biometric functions of an unnamed US state's identity system. It was tied to a stalled migration of more than 20 million records, and the upgraded system is now in production. Against Idemia's own pilot baseline, teams finished features about 69% faster and saved an estimated 37 developer-days across 14 features. A full QA cycle dropped from a day to about an hour, and a new validation tool caught two defects before they affected the migration.",
+        "Why it matters: most talk about government AI agents is about citizen chatbots. This is the quieter use, working down the legacy code that blocks everything else. Adoption was earned rather than mandated: daily use among eligible engineers grew from under 10% in February to about 37% by late June. The results are vendor-reported, so treat them as directional.",
+        "As a delivery leader, the controls are what I would copy. The agent worked only on source code, documentation and tests, never on production data. An engineer reviewed and approved each stage, from requirements through design, code and testing, and leadership shared results every week.",
+        "My takeaway: point your first coding agent at a stalled modernization backlog, keep it away from live data, and make engineer sign-off a gate at every stage, not a final check."
+      ],
+      "tags": [
+        "Adoption",
+        "Government",
+        "Governance"
+      ],
+      "sources": [
+        {
+          "title": "AWS Public Sector Blog: IDEMIA Civil Identity modernizes state identity systems faster with Kiro (December 2026)",
+          "url": "https://aws.amazon.com/blogs/publicsector/idemia-civil-identity-modernizes-state-identity-systems-faster-with-kiro/"
+        },
+        {
+          "title": "Biometric Update: AI coding agents take on legacy government digital identity systems (December 2026)",
+          "url": "https://www.biometricupdate.com/202612/ai-coding-agents-take-on-legacy-government-digital-identity-systems"
+        }
+      ]
     }
   ]
 }
