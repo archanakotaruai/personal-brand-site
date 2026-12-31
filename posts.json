@@ -1993,6 +1993,37 @@
           "url": "https://www.biometricupdate.com/202612/ai-coding-agents-take-on-legacy-government-digital-identity-systems"
         }
       ]
+    },
+    {
+      "slug": "2026-12-31-ai-agents-run-most-laptop-commands-approvals-off",
+      "date": "2026-12-31",
+      "title": "AI agents now run most laptop commands. One in five skip approval.",
+      "summary": "Bloom's study of 10,000+ work computers found agents on 94% of them, issuing most shell commands, often with approval prompts switched off.",
+      "body": [
+        "Bloom Security's Atlas report analyzed anonymized 2026 data from more than 10,000 enterprise workstations running its software. AI agents ran on 94% of them and issued more than half of all shell commands. About one agent session in five ran with permission prompts turned off, and nearly one in three among non-technical staff. On one in 14 agent endpoints, an agent wiped a directory, dropped a database or force-pushed over shared code without sign-off.",
+        "Why it matters: the approval step most rollout plans rely on is being switched off by the people it is meant to protect. On 14% of endpoints, agents reached production Kubernetes or cloud environments, and prompts were disabled on nearly half of those. The data comes from one vendor's customers, so treat it as direction, not a census.",
+        "As a delivery leader, I read this as a design problem more than a discipline problem. The report puts most of the risk down to good-faith shortcuts, not attackers. If every prompt interrupts routine work, people will turn them off. Approvals should fire on actions that are hard to undo, and an agent's access should keep it out of production by default.",
+        "My takeaway: list the few agent actions you cannot easily reverse, such as deletes, force-pushes and production changes, and enforce approval for those at the system level, not through a setting any user can toggle."
+      ],
+      "tags": [
+        "Adoption",
+        "Security",
+        "Governance"
+      ],
+      "sources": [
+        {
+          "title": "SiliconANGLE: AI agents now run more than half of shell commands on enterprise endpoints, Bloom finds (December 2026)",
+          "url": "https://siliconangle.com/2026/12/14/ai-agents-now-run-more-than-half-of-shell-commands-on-enterprise-endpoints-bloom-finds/"
+        },
+        {
+          "title": "Help Net Security: Unapproved AI commands wipe directories, drop databases and overwrite shared code (December 2026)",
+          "url": "https://helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report"
+        },
+        {
+          "title": "The Next Web: Bloom's Atlas report finds AI agents running on 94% of enterprise endpoints (December 2026)",
+          "url": "https://thenextweb.com/news/bloom-atlas-report-ai-agents-enterprise-endpoints"
+        }
+      ]
     }
   ]
 }
