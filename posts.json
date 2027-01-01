@@ -2024,6 +2024,37 @@
           "url": "https://thenextweb.com/news/bloom-atlas-report-ai-agents-enterprise-endpoints"
         }
       ]
+    },
+    {
+      "slug": "2027-01-01-korea-ai-agent-open-lab-test-before-trust",
+      "date": "2027-01-01",
+      "title": "Korea will test companies' AI agents before they buy on users' behalf",
+      "summary": "Korea's science ministry plans an AI Agent Open Lab to test company agents for risk, plus a pilot of agents that shop and pay, checked against four standards.",
+      "body": [
+        "On December 18, South Korea's Ministry of Science and ICT and the National Information Society Agency announced two plans for the coming year at Agentic AI Connect 2026 in Seoul, attended by about 600 people. An AI Agent Open Lab will diagnose risks in agents that companies build or deploy, offer improvement advice, and give firms a sandbox to verify performance, safety and reliability. Alongside it, a pilot will let AI agents search for products, buy them and pay for users, with financial, e-commerce and AI safety firms taking part.",
+        "Why it matters: the pilot is checked against four standards. Can the agent's identity be verified? Did the user really grant purchase and payment authority? Do the transaction details match what the user intended? Is the payment secure and the history traceable? The lab also targets tool-execution errors and agents using permissions they were not given.",
+        "As a delivery leader, I like that this puts testing before trust. Those four questions are a usable acceptance checklist for any agent that spends money or acts for a customer, whoever runs the test.",
+        "My takeaway: before an agent touches payments, write down how you will prove its identity, the user's consent, intent match and a traceable record, and test each one in a sandbox first."
+      ],
+      "tags": [
+        "Adoption",
+        "Governance",
+        "Government"
+      ],
+      "sources": [
+        {
+          "title": "The Herald Business: Government to launch 'AI Agent Open Lab' to vet risks, pilot payment services (December 2026)",
+          "url": "https://mbiz.heraldcorp.com/article/10974119"
+        },
+        {
+          "title": "JKN: What if AI Makes Unauthorized Payments? Government Sets 4 Inspection Standards (December 2026)",
+          "url": "https://news.jkn.co.kr/editions/english/post/1176692"
+        },
+        {
+          "title": "JKN: Government to Verify Safety of AI That Handles Shopping and Payments (December 2026)",
+          "url": "https://news.jkn.co.kr/editions/english/post/1176300"
+        }
+      ]
     }
   ]
 }
